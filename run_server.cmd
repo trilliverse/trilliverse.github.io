@@ -11,4 +11,4 @@ if errorlevel 1 (
   exit /b 1
 )
 
-call bundle exec jekyll serve --livereload
+call bundle exec jekyll serve --livereload --open-url
