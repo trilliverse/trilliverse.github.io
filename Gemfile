@@ -24,6 +24,12 @@ gem "jekyll-feed"
 gem "jekyll-redirect-from"
 gem "faraday-retry"
 
+# Windows and JRuby do not include IANA time zone data.
+platforms :mingw, :x64_mingw, :mswin, :jruby do
+  gem "tzinfo", ">= 1", "< 3"
+  gem "tzinfo-data"
+end
+
 
 # Local serve dependency
 group :development do
