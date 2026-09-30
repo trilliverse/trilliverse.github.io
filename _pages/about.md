@@ -30,12 +30,25 @@ I am currently engaged in research projects and preparing manuscripts for submis
 
 
 # 🔥 News
+- *2026.10*: 🎉 Awarded the **National Scholarship** (Undergraduate) for the 2025–2026 academic year.
+- *2026.09*: 📄 One paper got accepted by **NeurIPS 2026**.
 - *2026.09*: 📄 One paper got accepted by ACM **TKDD**.
 - *2026.05*: 🚀 Launched the [BDMA Wiki](https://trilliverse.github.io/scut-bdma-wiki/), a collaborative knowledge base for major **B**ig **D**ata **M**anagement and **A**pplication.
 - *2025.10*: 🏅 Achieved a Bronze Medal in the 2025 **ICPC** Asia Regional Contest.
-- *2025.10*: 🎉 Awarded the **National Scholarship** (Undergraduate) for the 2024–2025 academic year.
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/paper/HierarchicalSP.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[S&P: Towards Scalable and Powerful Graph Learning with Hierarchical Structural Acquisition](https://openreview.net/forum?id=SlDtKO7Xq7)
+
+Mingqi Yang, **Zhaoyu Liu**, Wenjie Feng
+
+[**Repo**](https://github.com/trilliverse/HierarchicalSP)
+- S&P: A hierarchical graph learning framework bridging GNN expressiveness and scalability.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TKDD 2026</div><img src='images/paper/FairFormer.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -64,6 +77,7 @@ Mingqi Yang, **Zhaoyu Liu**
 <!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
 
 # 🏅 Honors and Awards
+- *2026.10* **National Scholarship** (Undergraduate), China, Academic Year 2025–2026.
 - *2025.10* Bronze Medal, The 2025 **ICPC** Asia Chengdu Regional Contest.
 - *2025.10* **National Scholarship** (Undergraduate), China, Academic Year 2024–2025.
 - *2024.10* **National Scholarship** (Undergraduate), China, Academic Year 2023–2024.
