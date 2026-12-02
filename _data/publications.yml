@@ -1,0 +1,27 @@
+highlight_author: "Zhaoyu Liu"
+
+# Papers with an image appear first. Each layout follows the order below.
+# Omit image for a compact entry. Image dimensions, summary, and links are optional.
+papers:
+  - title: "S&P: Towards Scalable and Powerful Graph Learning with Hierarchical Structural Acquisition"
+    venue: "NeurIPS 2026"
+    url: "https://openreview.net/forum?id=SlDtKO7Xq7"
+    authors: ["Mingqi Yang", "Zhaoyu Liu", "Wenjie Feng"]
+    summary: "S&P: A hierarchical graph learning framework bridging GNN expressiveness and scalability."
+    image:
+      path: "/images/paper/HierarchicalSP.png"
+      alt: "S&P research poster showing the hierarchical graph learning framework and experimental results"
+      width: 500
+      height: 300
+    links:
+      pdf: "https://openreview.net/pdf?id=SlDtKO7Xq7"
+      poster: "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152481.png?t=1794491947.6273158"
+      code: "https://github.com/trilliverse/HierarchicalSP"
+
+  - title: "Fair Graph Learning Needs Expressiveness: Rethinking Fairness from the Spectral Perspective"
+    venue: "TKDD 2026"
+    url: "https://dl.acm.org/doi/10.1145/3848028"
+    authors: ["Mingqi Yang", "Zhaoyu Liu"]
+    links:
+      pdf: "https://dl.acm.org/doi/epdf/10.1145/3848028"
+      code: "https://github.com/qslim/expressive-fair-learning"

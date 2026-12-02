@@ -1,0 +1,52 @@
+{% assign paper = include.paper %}
+
+{% capture heading -%}
+  <span class="badge badge--inline">{{ paper.venue | escape }}</span> <a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a>
+{%- endcapture %}
+
+{% capture authors -%}
+  {%- for author in paper.authors -%}
+    {%- if author == site.data.publications.highlight_author -%}
+      <strong>{{ author | escape }}</strong>
+    {%- else -%}
+      {{ author | escape }}
+    {%- endif -%}
+    {%- unless forloop.last %}, {% endunless -%}
+  {%- endfor -%}.
+{%- endcapture %}
+
+{% capture resources -%}
+  {%- assign link_types = 'pdf poster code' | split: ' ' -%}
+  {%- assign has_link = false -%}
+  {%- for link_type in link_types -%}
+    {%- assign url = paper.links[link_type] -%}
+    {%- if url and url != empty -%}
+      {%- if has_link %} · {% endif -%}
+      <a class="paper-resource-link" href="{{ url | escape }}">
+        {%- case link_type -%}
+          {%- when 'pdf' -%}
+            <span class="paper-pdf-icon" aria-hidden="true"><i class="far fa-file-pdf"></i></span> PDF
+          {%- when 'poster' -%}
+            <i class="far fa-image" aria-hidden="true"></i> Poster
+          {%- when 'code' -%}
+            <i class="fab fa-github" aria-hidden="true"></i> Code
+        {%- endcase -%}
+      </a>
+      {%- assign has_link = true -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture %}
+
+{% if paper.image -%}
+<div class="paper-box">
+<div class="paper-box-text">
+  <p>{{ heading }}</p>
+  <p>{{ authors }}</p>
+  {% if paper.summary and paper.summary != empty %}<p>{{ paper.summary | escape }}</p>{% endif %}
+  {% if resources != empty %}<p>{{ resources }}</p>{% endif %}
+</div>
+<img class="paper-box-image" src="{{ paper.image.path | relative_url | escape }}" alt="{{ paper.image.alt | default: paper.title | escape }}"{% if paper.image.width and paper.image.height %} width="{{ paper.image.width }}" height="{{ paper.image.height }}"{% endif %}>
+</div>
+{%- else -%}
+<li>{{ heading }}, {{ authors }}{% if resources != empty %} {{ resources }}{% endif %}</li>
+{%- endif %}

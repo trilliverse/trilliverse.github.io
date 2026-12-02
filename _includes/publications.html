@@ -1,0 +1,15 @@
+{% assign papers = site.data.publications.papers %}
+{% assign illustrated_papers = papers | where_exp: 'paper', 'paper.image != nil' %}
+{% assign compact_papers = papers | where_exp: 'paper', 'paper.image == nil' %}
+
+{% for paper in illustrated_papers %}
+  {% include publication.html paper=paper %}
+{% endfor %}
+
+{% if compact_papers.size > 0 %}
+<ul>
+{% for paper in compact_papers %}
+  {% include publication.html paper=paper %}
+{% endfor %}
+</ul>
+{% endif %}

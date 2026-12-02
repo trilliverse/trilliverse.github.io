@@ -36,45 +36,9 @@ I am currently engaged in research projects and preparing manuscripts for submis
 - *2026.05*: 🚀 Launched the [BDMA Wiki](https://trilliverse.github.io/scut-bdma-wiki/), a collaborative knowledge base for major **B**ig **D**ata **M**anagement and **A**pplication.
 - *2025.10*: 🏅 Achieved a Bronze Medal in the 2025 **ICPC** Asia Regional Contest.
 
-# 📝 Publications 
+# 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/paper/HierarchicalSP.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[S&P: Towards Scalable and Powerful Graph Learning with Hierarchical Structural Acquisition](https://openreview.net/forum?id=SlDtKO7Xq7)
-
-Mingqi Yang, **Zhaoyu Liu**, Wenjie Feng
-
-[**Repo**](https://github.com/trilliverse/HierarchicalSP)
-- S&P: A hierarchical graph learning framework bridging GNN expressiveness and scalability.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TKDD 2026</div><img src='images/paper/FairFormer.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Fair Graph Learning Needs Expressiveness: Rethinking Fairness from the Spectral Perspective](https://dl.acm.org/doi/10.1145/3848028)
-
-Mingqi Yang, **Zhaoyu Liu**
-
-[**Repo**](https://github.com/qslim/expressive-fair-learning)
-- FairFormer: Fair graph learning with universal spectral expressiveness and lightweight logit-space decorrelation.
-</div>
-</div>
-
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TKDD 2026</div><img src='images/template/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Fair Graph Learning Needs Expressiveness: Rethinking Fairness from the Spectral Perspective](https://dl.acm.org/doi/10.1145/3848028)
-
-Mingqi Yang, **Zhaoyu Liu**
-
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div> -->
-
-<!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
+{% include publications.html %}
 
 # 🏅 Honors and Awards
 - *2026.10* **National Scholarship** (Undergraduate), China, Academic Year 2025–2026.
